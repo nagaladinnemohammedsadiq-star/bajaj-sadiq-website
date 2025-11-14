@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bajaj Sadiq - Insurance Agent</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #1e3c72 0%, #2a5298 100%);
+            min-height: 100vh;
+            padding: 20px;
+        }
+        
+        .container {
+            max-width: 1000px;
+            margin: 0 auto;
+            background: white;
+            border-radius: 20px;
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+            overflow: hidden;
+        }
+        
+        header {
+            background: linear-gradient(135deg, #003d82 0%, #0066cc 100%);
+            color: white;
+            padding: 40px;
+            text-align: center;
+        }
+        
+        header h1 {
+            font-size: 2.5em;
+            font-weight: bold;
+            margin-bottom: 10px;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+        }
+        
+        header p {
+            font-size: 1.2em;
+            opacity: 0.95;
+            letter-spacing: 1px;
+        }
+        
+        .agent-section {
+            padding: 40px;
+            text-align: center;
+            border-bottom: 3px solid #f0ad4e;
+        }
+        
+        .agent-section h2 {
+            color: #003d82;
+            font-size: 2.2em;
+            margin-bottom: 10px;
+        }
+        
+        .agent-title {
+            color: #f0ad4e;
+            font-size: 1.3em;
+            font-weight: 600;
+            margin-bottom: 30px;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+        }
+        
+        .contact-section {
+            padding: 40px;
+        }
+        
+        .contact-section h3 {
+            color: #003d82;
+            font-size: 1.8em;
+            margin-bottom: 30px;
+            text-align: center;
+        }
+        
+        .form-container {
+            background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+            padding: 35px;
+            border-radius: 15px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+        }
+        
+        .form-group {
+            margin-bottom: 25px;
+        }
+        
+        .form-group label {
+            display: block;
+            color: #333;
+            font-weight: 600;
+            margin-bottom: 8px;
+            font-size: 1.1em;
+        }
+        
+        .form-group input {
+            width: 100%;
+            padding: 15px;
+            border: 2px solid #ddd;
+            border-radius: 8px;
+            font-size: 1em;
+            transition: all 0.3s ease;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        
+        .form-group input:focus {
+            outline: none;
+            border-color: #0066cc;
+            box-shadow: 0 0 8px rgba(0, 102, 204, 0.3);
+            background-color: #fff;
+        }
+        
+        .form-group input::placeholder {
+            color: #999;
+        }
+        
+        .submit-btn {
+            width: 100%;
+            padding: 16px;
+            background: linear-gradient(135deg, #0066cc 0%, #003d82 100%);
+            color: white;
+            border: none;
+            border-radius: 8px;
+            font-size: 1.1em;
+            font-weight: 700;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+        
+        .submit-btn:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 10px 25px rgba(0, 102, 204, 0.4);
+        }
+        
+        .submit-btn:active {
+            transform: translateY(-1px);
+        }
+        
+        .info-box {
+            background: #e8f4f8;
+            border-left: 5px solid #0066cc;
+            padding: 20px;
+            margin-bottom: 30px;
+            border-radius: 5px;
+        }
+        
+        .info-box p {
+            color: #333;
+            font-size: 1em;
+            line-height: 1.6;
+        }
+        
+        footer {
+            background: #333;
+            color: white;
+            text-align: center;
+            padding: 25px;
+            margin-top: 20px;
+        }
+        
+        footer p {
+            font-size: 0.95em;
+            margin-bottom: 8px;
+        }
+        
+        .success-message {
+            display: none;
+            background: #d4edda;
+            border: 2px solid #28a745;
+            color: #155724;
+            padding: 20px;
+            border-radius: 8px;
+            margin-bottom: 20px;
+            text-align: center;
+            font-weight: 600;
+        }
+        
+        @media (max-width: 768px) {
+            header h1 {
+                font-size: 1.8em;
+            }
+            
+            .agent-section h2 {
+                font-size: 1.6em;
+            }
+            
+            .form-container {
+                padding: 20px;
+            }
+            
+            .form-group input {
+                padding: 12px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🛡️ BAJAJ SADIQ</h1>
+            <p>Professional Insurance Agent</p>
+        </header>
+        
+        <div class="agent-section">
+            <h2>MOHAMMED SADIQ</h2>
+            <p class="agent-title">Bajaj Allianz Insurance Agent</p>
+            <p style="color: #666; font-size: 1.05em; margin-top: 15px;">
+                Your trusted partner for comprehensive insurance solutions
+            </p>
+        </div>
+        
+        <div class="contact-section">
+            <h3>📞 Contact For More Details</h3>
+            
+            <div class="info-box">
+                <p>
+                    ✓ Fill out the form below with your details and mobile number<br>
+                    ✓ Get instant assistance from our team<br>
+                    ✓ We provide comprehensive insurance solutions tailored to your needs
+                </p>
+            </div>
+            
+            <div class="form-container">
+                <div class="success-message" id="successMessage">
+                    ✓ Thank you! Your information has been submitted successfully.
+                </div>
+                
+                <form id="contactForm">
+                    <div class="form-group">
+                        <label for="name">YOUR NAME *</label>
+                        <input 
+                            type="text" 
+                            id="name" 
+                            name="name" 
+                            placeholder="Enter your full name" 
+                            required
+                        >
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="mobile">MOBILE NUMBER *</label>
+                        <input 
+                            type="tel" 
+                            id="mobile" 
+                            name="mobile" 
+                            placeholder="Enter your 10-digit mobile number" 
+                            pattern="[0-9]{10}"
+                            required
+                        >
+                    </div>
+                    
+                    <button type="submit" class="submit-btn">SUBMIT DETAILS</button>
+                </form>
+            </div>
+        </div>
+        
+        <footer>
+            <p>&copy; 2025 Bajaj Sadiq Insurance Agency. All rights reserved.</p>
+            <p>Professional Insurance Solutions | Trusted Partner</p>
+        </footer>
+    </div>
+    
+    <script>
+        // Handle form submission
+        document.getElementById('contactForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            // Get form values
+            const name = document.getElementById('name').value.trim();
+            const mobile = document.getElementById('mobile').value.trim();
+            
+            // Validate inputs
+            if (name === '' || mobile === '') {
+                alert('Please fill in all fields');
+                return;
+            }
+            
+            if (mobile.length !== 10 || isNaN(mobile)) {
+                alert('Please enter a valid 10-digit mobile number');
+                return;
+            }
+            
+            // Display success message
+            const successMessage = document.getElementById('successMessage');
+            successMessage.style.display = 'block';
+            successMessage.innerHTML = `✓ Thank you ${name}! Your information has been submitted successfully.<br>Our team will contact you shortly at ${mobile}`;
+            
+            // Log the data (in real application, this would send to backend)
+            console.log('User Information:', {
+                name: name,
+                mobile: mobile,
+                timestamp: new Date().toLocaleString()
+            });
+            
+            // Clear form fields
+            document.getElementById('contactForm').reset();
+            
+            // Hide success message after 5 seconds
+            setTimeout(function() {
+                successMessage.style.display = 'none';
+            }, 5000);
+        });
+        
+        // Real-time mobile number validation
+        document.getElementById('mobile').addEventListener('input', function(e) {
+            this.value = this.value.replace(/[^0-9]/g, '').slice(0, 10);
+        });
+    </script>
+</body>
+</html>
